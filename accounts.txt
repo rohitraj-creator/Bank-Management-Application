@@ -1,0 +1,2 @@
+10001|John Doe|28|Male|123 Maple Avenue, NY|9876543210|john.doe@gmail.com|Savings|5000.00
+10002|Sarah Connor|35|Female|456 Sky Road, LA|8765432109|s.connor@cyberdyne.com|Current|12500.00
